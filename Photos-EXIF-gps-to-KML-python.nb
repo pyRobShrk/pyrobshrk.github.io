@@ -4,8 +4,8 @@
 #   top_hidden: true
 # ---%%
 <h1>Geotagged photos to KML</h1>
-<h2>This project has been superceded by <a href="http://kmz.photos">kmz.photos</a>.</h2>
-<h3>kmz.photos has improved this tool with status reporting, embedded images, and ability to install as a web app.</h3>
+<h2>This project has been superceded by <a href="http://kmz.pictures">kmz.pictures</a>.</h2>
+<h3>kmz.pictures has improved this tool with status reporting, embedded images, and ability to install as a web app.</h3>
 <p>This tool takes a number of <a href="https://en.wikipedia.org/wiki/Geotagged_photograph" rel="noopener noreferrer nofollow">geotagged photos</a>
 , reads the GPS data, and makes a KML file with markers for each photo. Each marker also includes a photo overlay, showing the direction the photo
   was taken (or north if that information is missing from the meta data). In order to get the photo overlays to show up in Google Earth, the kml needs
